@@ -17,3 +17,6 @@
 <div align="center">
   <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/suryansh34/suryansh34/output/github-snake-dark.svg" />
 </div>
+
+<!-- Phase 4: Leetcode Stats -->
+![LeetCode Stats](https://leetcard.jacoblin.cool/Suryansh_Sahu15)   
